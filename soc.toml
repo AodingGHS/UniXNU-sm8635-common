@@ -1,0 +1,10 @@
+schema_version = 2
+
+[soc]
+name = "sm8635"
+description = "Qualcomm SM8635 (Cliffs), hardware description only"
+source_repository = "stock:chenfeng/OS3.0.310.0.WNJCNXM/vendor_boot"
+source_revision = "008440e03d72bb24204ffa204b3624efc4334435776e4f5daa9f37e257df0b1f"
+
+[components]
+include = ["ArmDTPlatform", "ArmCpu"]
