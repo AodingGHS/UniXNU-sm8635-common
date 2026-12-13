@@ -1,1 +1,5 @@
 # No SM8635 kernel patches qualified yet. Do not inherit SM8550 power or SMP patches.
+#
+# sm8635-boot-progress-context.patch only supplies an empty, guarded block that the
+# iPhone 27.0.1 OS patch series expects to find; it adds no behaviour.
+sm8635-boot-progress-context.patch
